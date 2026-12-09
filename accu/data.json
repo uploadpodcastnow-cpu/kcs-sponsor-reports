@@ -1,0 +1,536 @@
+{
+ "sponsor": "America’s Christian Credit Union",
+ "show": "The Kirk Cameron Show",
+ "preparedBy": "The Podcast Upload",
+ "shortName": "ACCU",
+ "socialPage": "Kirk’s Instagram and The Kirk Cameron Show pages",
+ "newsletter": false,
+ "months": [
+  {
+   "key": "2026-01",
+   "episodes": [
+    {
+     "date": "2026-01-09",
+     "ep": "94",
+     "title": "Maduro vs. Trump",
+     "read": "Mid 23:26",
+     "yt": 64140,
+     "fb": 188363,
+     "audio": 6888,
+     "total": 259391,
+     "front": null,
+     "mid": 18445
+    },
+    {
+     "date": "2026-01-16",
+     "ep": "97",
+     "title": "The Gospel Hidden in Lord of the Rings",
+     "read": "Front 0:58 · Mid 10:38",
+     "yt": 25715,
+     "fb": 97814,
+     "audio": 5999,
+     "total": 129528,
+     "front": 18399,
+     "mid": 8822
+    },
+    {
+     "date": "2026-01-23",
+     "ep": "100",
+     "title": "Trump and Greenland",
+     "read": "Mid 14:33",
+     "yt": 28276,
+     "fb": 69745,
+     "audio": 6402,
+     "total": 104423,
+     "front": null,
+     "mid": 13215
+    }
+   ],
+   "social": [],
+   "newsletter": []
+  },
+  {
+   "key": "2026-02",
+   "episodes": [
+    {
+     "date": "2026-02-04",
+     "ep": "105",
+     "title": "Hellgate’s Greatest Hits: Truth, Tension…",
+     "read": "Mid 22:28",
+     "yt": 22975,
+     "fb": 53723,
+     "audio": null,
+     "total": 76698,
+     "front": null,
+     "mid": 8174
+    },
+    {
+     "date": "2026-02-06",
+     "ep": "106",
+     "title": "Epstein, the Pope, and a Nation at a…",
+     "read": "Mid 17:24",
+     "yt": 90525,
+     "fb": 146898,
+     "audio": 7914,
+     "total": 245337,
+     "front": null,
+     "mid": 25585
+    },
+    {
+     "date": "2026-02-13",
+     "ep": "108",
+     "title": "Nancy Guthrie and the Super Bowl",
+     "read": "Mid 12:52",
+     "yt": 32331,
+     "fb": 51850,
+     "audio": 6590,
+     "total": 90771,
+     "front": null,
+     "mid": 11162
+    },
+    {
+     "date": "2026-02-20",
+     "ep": "111",
+     "title": "The 2026 Olympics",
+     "read": "Mid 13:21",
+     "yt": 8097,
+     "fb": 44843,
+     "audio": 5988,
+     "total": 58928,
+     "front": null,
+     "mid": 4057
+    },
+    {
+     "date": "2026-02-27",
+     "ep": "114",
+     "title": "Hillary Clinton & El Mencho",
+     "read": "Mid 25:09",
+     "yt": 15548,
+     "fb": 70252,
+     "audio": 6474,
+     "total": 92274,
+     "front": null,
+     "mid": 8357
+    }
+   ],
+   "social": [],
+   "newsletter": []
+  },
+  {
+   "key": "2026-03",
+   "episodes": [
+    {
+     "date": "2026-03-06",
+     "ep": "117",
+     "title": "Are We Heading Toward Armageddon?",
+     "read": "Mid 13:54",
+     "yt": 69341,
+     "fb": 174343,
+     "audio": 6663,
+     "total": 250347,
+     "front": null,
+     "mid": 25730
+    },
+    {
+     "date": "2026-03-13",
+     "ep": "120",
+     "title": "How Should Christians Respond to War?",
+     "read": "Mid 14:08",
+     "yt": 21150,
+     "fb": 69577,
+     "audio": 5675,
+     "total": 96402,
+     "front": null,
+     "mid": 9306
+    },
+    {
+     "date": "2026-03-20",
+     "ep": "123",
+     "title": "The Duggar Scandal, Global Conflict …",
+     "read": "Mid 26:43",
+     "yt": 37939,
+     "fb": 113917,
+     "audio": 8172,
+     "total": 160028,
+     "front": null,
+     "mid": 10488
+    },
+    {
+     "date": "2026-03-27",
+     "ep": "126",
+     "title": "Government Fails, Big Tech Exposed, Culture…",
+     "read": "Mid 19:10",
+     "yt": 18912,
+     "fb": 56906,
+     "audio": 5813,
+     "total": 81631,
+     "front": null,
+     "mid": 8971
+    }
+   ],
+   "social": [],
+   "newsletter": []
+  },
+  {
+   "key": "2026-04",
+   "episodes": [
+    {
+     "date": "2026-04-03",
+     "ep": "129",
+     "title": "Terror in America? The Pattern No One Is…",
+     "read": "Mid 16:57",
+     "yt": 20266,
+     "fb": 52503,
+     "audio": 5694,
+     "total": 78463,
+     "front": null,
+     "mid": 10817
+    },
+    {
+     "date": "2026-04-10",
+     "ep": "132",
+     "title": "Dear Trump: Let’s Talk About That Easter…",
+     "read": "Mid 17:02",
+     "yt": 61090,
+     "fb": 257966,
+     "audio": 5806,
+     "total": 324862,
+     "front": null,
+     "mid": 24191
+    },
+    {
+     "date": "2026-04-17",
+     "ep": "135",
+     "title": "Trump Supporters Agree: This Crossed the…",
+     "read": "Mid 12:26",
+     "yt": 50327,
+     "fb": 187174,
+     "audio": 6063,
+     "total": 243564,
+     "front": null,
+     "mid": 25942
+    },
+    {
+     "date": "2026-04-24",
+     "ep": "138",
+     "title": "Did AI Help Plan Evil? OpenAI Under…",
+     "read": "Mid 16:27",
+     "yt": 13437,
+     "fb": 50656,
+     "audio": 5418,
+     "total": 69511,
+     "front": null,
+     "mid": 5650
+    }
+   ],
+   "social": [],
+   "newsletter": []
+  },
+  {
+   "key": "2026-05",
+   "episodes": [
+    {
+     "date": "2026-05-01",
+     "ep": "141",
+     "title": "The Most Dangerous Job in America?",
+     "read": "Mid 16:34",
+     "yt": 11007,
+     "fb": 63032,
+     "audio": 5183,
+     "total": 79222,
+     "front": null,
+     "mid": 5289
+    },
+    {
+     "date": "2026-05-08",
+     "ep": "144",
+     "title": "The Supreme Court Just Stepped In. Here Is…",
+     "read": "Mid 13:37",
+     "yt": 6574,
+     "fb": 51242,
+     "audio": 4996,
+     "total": 62812,
+     "front": null,
+     "mid": 3852
+    },
+    {
+     "date": "2026-05-15",
+     "ep": "147",
+     "title": "The American Idol Winner Nobody Expected",
+     "read": "Mid 17:35",
+     "yt": 64706,
+     "fb": 954521,
+     "audio": 5158,
+     "total": 1024385,
+     "front": null,
+     "mid": 18331
+    },
+    {
+     "date": "2026-05-22",
+     "ep": "150",
+     "title": "The Most Disturbing Show on TV Just Proved…",
+     "read": "Mid 17:42",
+     "yt": 163846,
+     "fb": 85686,
+     "audio": 5290,
+     "total": 254822,
+     "front": null,
+     "mid": 23999
+    },
+    {
+     "date": "2026-05-29",
+     "ep": "153",
+     "title": "Regenerative Farming Is Healing the Land…",
+     "read": "Mid 16:10",
+     "yt": 29291,
+     "fb": 74339,
+     "audio": 5107,
+     "total": 108737,
+     "front": null,
+     "mid": 8857
+    }
+   ],
+   "social": [
+    {
+     "date": "2026-05-12",
+     "kind": "Reel",
+     "title": "Neverland Ranch",
+     "platform": "Instagram",
+     "views": 248631,
+     "interactions": 10705,
+     "clicks": null
+    },
+    {
+     "date": "2026-05-20",
+     "kind": "Reel",
+     "title": "\"Somehow the idea of a healthy family…\"",
+     "platform": "Instagram",
+     "views": 506636,
+     "interactions": 48015,
+     "clicks": null
+    }
+   ],
+   "newsletter": []
+  },
+  {
+   "key": "2026-06",
+   "episodes": [
+    {
+     "date": "2026-06-05",
+     "ep": "156",
+     "title": "Alpha Gal Is Real. The Panic Isn't.",
+     "read": "Mid 11:51",
+     "yt": 22059,
+     "fb": 290511,
+     "audio": 5018,
+     "total": 317588,
+     "front": null,
+     "mid": 18026
+    },
+    {
+     "date": "2026-06-12",
+     "ep": "159",
+     "title": "Spielberg's Alien Movie Asked a Big…",
+     "read": "Mid 16:55",
+     "yt": 56834,
+     "fb": 775109,
+     "audio": 4975,
+     "total": 836918,
+     "front": null,
+     "mid": 34930
+    },
+    {
+     "date": "2026-06-19",
+     "ep": "162",
+     "title": "The Real History of Father's Day. Why Strong…",
+     "read": "Mid 11:48",
+     "yt": 8289,
+     "fb": 50688,
+     "audio": 4455,
+     "total": 63432,
+     "front": null,
+     "mid": 3939
+    },
+    {
+     "date": "2026-06-26",
+     "ep": "165",
+     "title": "The UFC fight at the White House changed my…",
+     "read": "Mid 11:16",
+     "yt": 20608,
+     "fb": 60114,
+     "audio": 4889,
+     "total": 85611,
+     "front": null,
+     "mid": 7181
+    }
+   ],
+   "social": [],
+   "newsletter": []
+  },
+  {
+   "key": "2026-07",
+   "episodes": [
+    {
+     "date": "2026-07-03",
+     "ep": "168",
+     "title": "Toy Story 5 has a faith lesson every parent…",
+     "read": "Mid 18:22",
+     "yt": 34151,
+     "fb": 655162,
+     "audio": 4900,
+     "total": 694213,
+     "front": null,
+     "mid": 14063
+    },
+    {
+     "date": "2026-07-10",
+     "ep": "171",
+     "title": "Christian Men Are Drinking Whiskey And…",
+     "read": "Mid 18:23",
+     "yt": 220396,
+     "fb": 3335791,
+     "audio": 6555,
+     "total": 3562742,
+     "front": null,
+     "mid": 144630
+    },
+    {
+     "date": "2026-07-17",
+     "ep": "174",
+     "title": "I Apologized to God After Filming This Scene",
+     "read": "Mid 20:19",
+     "yt": 383795,
+     "fb": 171807,
+     "audio": 5028,
+     "total": 560630,
+     "front": null,
+     "mid": 51930
+    },
+    {
+     "date": "2026-07-24",
+     "ep": "177",
+     "title": "Why Everyone Is Suddenly a Narcissist",
+     "read": "Front 0:44 · Mid 19:07",
+     "yt": 36460,
+     "fb": 88191,
+     "audio": 5313,
+     "total": 129964,
+     "front": 37044,
+     "mid": 11029
+    }
+   ],
+   "social": [],
+   "newsletter": []
+  },
+  {
+   "key": "2026-08",
+   "episodes": [
+    {
+     "date": "2026-08-07",
+     "ep": "183",
+     "title": "Was the Garden of Eden God's Permanent Diet…",
+     "read": "Mid 16:21",
+     "yt": 45089,
+     "fb": 91362,
+     "audio": 4643,
+     "total": 141094,
+     "front": null,
+     "mid": 11017
+    },
+    {
+     "date": "2026-08-14",
+     "ep": "186",
+     "title": "Taylor Swift Just Made History. Here's Why…",
+     "read": "Mid 14:40",
+     "yt": 62222,
+     "fb": 127266,
+     "audio": 4703,
+     "total": 194191,
+     "front": null,
+     "mid": 10959
+    },
+    {
+     "date": "2026-08-21",
+     "ep": "189",
+     "title": "Two NBA Men Are Forcing The WNBA To Define…",
+     "read": "Mid 14:36",
+     "yt": 34013,
+     "fb": null,
+     "audio": 4617,
+     "total": 38630,
+     "front": null,
+     "mid": 8367
+    },
+    {
+     "date": "2026-08-28",
+     "ep": "192",
+     "title": "Hayden Panettiere Died at 36. Here's the…",
+     "read": "Mid 16:16",
+     "yt": 160460,
+     "fb": 284487,
+     "audio": 5003,
+     "total": 449950,
+     "front": null,
+     "mid": 37569
+    }
+   ],
+   "social": [
+    {
+     "date": "2026-08-27",
+     "kind": "Reel",
+     "title": "\"This isn't a grey area like some think…\"",
+     "platform": "Facebook + Instagram (crossposted)",
+     "views": 79038,
+     "interactions": 4171,
+     "clicks": 9
+    }
+   ],
+   "newsletter": []
+  },
+  {
+   "key": "2026-09",
+   "episodes": [
+    {
+     "date": "2026-09-04",
+     "ep": "195",
+     "title": "Dolly Parton Has Died. Here's the Story…",
+     "read": "Mid 15:33",
+     "yt": 60023,
+     "fb": 142802,
+     "audio": 5156,
+     "total": 207981,
+     "front": null,
+     "mid": 17390
+    },
+    {
+     "date": "2026-09-11",
+     "ep": "198",
+     "title": "Is AI Making Us Smarter or Dumber? The…",
+     "read": "Front 0:15 · Mid 16:41",
+     "yt": 37894,
+     "fb": 103802,
+     "audio": 5628,
+     "total": 147324,
+     "front": 39798,
+     "mid": 11902
+    },
+    {
+     "date": "2026-09-25",
+     "ep": "201",
+     "title": "Is Satan Attacking You? Ask Yourself This…",
+     "read": "Mid 17:48",
+     "yt": 22391,
+     "fb": 63816,
+     "audio": 5132,
+     "total": 91339,
+     "front": null,
+     "mid": 10129
+    }
+   ],
+   "social": [],
+   "newsletter": []
+  }
+ ],
+ "dataThrough": "2026-09-30",
+ "reportDate": "2026-12-09"
+}
