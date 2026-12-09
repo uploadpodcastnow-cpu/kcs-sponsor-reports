@@ -108,7 +108,8 @@ const RANGES = [['last3', 'the last 3 months', 'Last 3 months', keysAll.slice(-3
 const mc = document.getElementById('monthChips'), rc = document.getElementById('rangeChips'), V = document.getElementById('views');
 mc.innerHTML = keysAll.map(k => `<button class="chip" type="button" data-k="${k}" aria-pressed="false">${MON[ymd(k)[1] - 1]}</button>`).join('');
 rc.innerHTML = RANGES.map(r => `<button class="chip" type="button" data-r="${r[0]}" aria-pressed="false">${r[2]}</button>`).join('');
-document.getElementById('range').textContent = `January 1, 2026 – ${dt(D.dataThrough).replace(/^(\w+)/, m => MONL[MON.indexOf(m)])}`;
+const [fy, fm] = ymd(keysAll[0]);
+document.getElementById('range').textContent = `${MONL[fm - 1]} 1, ${fy} – ${dt(D.dataThrough).replace(/^(\w+)/, m => MONL[MON.indexOf(m)])}`;
 document.getElementById('fdate').textContent = `Report date: ${dt(D.reportDate)}`;
 
 let series = 'total', ro = null;
