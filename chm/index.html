@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sponsor Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/report.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="hd">
+  <div>
+    <span class="badge">Sponsor Report</span>
+    <h1 id="title">Sponsor Report</h1>
+    <p class="range" id="range"></p>
+  </div>
+  <img class="logo" id="logo" alt="Christian Healthcare Ministries" src="logo.png" hidden>
+</header>
+
+<div class="panel noprint" role="group" aria-label="Choose what to view">
+  <div class="prow"><span class="plbl">Month</span><div class="chips" id="monthChips"></div></div>
+  <div class="prow"><span class="plbl">At a glance</span><div class="chips" id="rangeChips"></div></div>
+  <div class="prow"><span class="plbl">Print</span>
+    <div><div class="chips">
+      <button class="chip" type="button" id="printOne">Print this view</button>
+      <button class="chip" type="button" id="printAll">Print every month</button>
+    </div><p class="hint" id="hint" hidden>If no print window opens, press Ctrl+P (Cmd+P on Mac) and choose “Save as PDF”.</p></div>
+  </div>
+</div>
+
+<div id="views"></div>
+
+
+
+<section class="keep">
+  <h2>About these numbers</h2>
+  <p class="sub">How the figures are collected</p>
+  <ul class="about">
+    <li>Each month covers the sponsored episodes, social posts and newsletters released that month. The comparison with the previous month compares one month’s placements with the previous month’s placements.</li>
+    <li>Views are platform counts from YouTube Studio and Meta Business Suite and include repeat views. Audio is Podbean downloads. Newsletter figures are from beehiiv.</li>
+    <li>Estimated viewers at a read = the platform’s views × its audience retention at the read’s timestamp (YouTube + Facebook). Audio listen-through is not measurable.</li>
+    <li>Each month’s figures are captured around the 10th of the following month, as lifetime-to-date totals for that month’s placements.</li>
+    <li>Reels crossposted to Facebook and Instagram are reported as one combined count, so they are shown as their own platform line.</li>
+  </ul>
+</section>
+
+<footer><span>Prepared by The Podcast Upload for The Kirk Cameron Show</span><span id="fdate"></span></footer>
+</div>
+
+<script src="../assets/report.js"></script>
+</body>
+</html>
