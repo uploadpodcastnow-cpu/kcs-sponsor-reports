@@ -5,6 +5,9 @@ document.title = `${D.sponsor} Sponsor Report`;
 document.getElementById('title').textContent = `${D.sponsor} × ${D.show}`;
 const lg = document.getElementById('logo'); lg.alt = D.sponsor; lg.hidden = false;
 const M = D.months;
+// Optional per-sponsor settings in data.json (defaults keep the original wording and sections)
+const SOCWHERE = D.socialPage || 'Kirk’s personal page';
+const HASNL = D.newsletter !== false;
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // 'an' before a short name read with a vowel sound (ADF, AiG, NRA), 'a' otherwise (CHM, BCE)
 const AN = n => (/^[A-Z]{2,}$/.test(n) ? /^[AEFHILMNORSX]/.test(n) : /^[aeiou]/i.test(n)) ? 'an' : 'a';
@@ -46,7 +49,7 @@ function view(keys, opts) {
   if (ps && ps.total) { const p = (s.total - ps.total) / ps.total * 100; lede += `, <b>${p >= 0 ? 'up' : 'down'} ${Math.abs(p).toFixed(1)}%</b> from ${esc(PREV)}`; }
   lede += '.';
   const nR = s.soc.filter(p => p.kind === 'Reel').length, nS = s.soc.length - nR;
-  const socNote = s.soc.length ? [nR ? `${nR} Reel${nR === 1 ? '' : 's'}` : '', nS ? `${nS} Stor${nS === 1 ? 'y' : 'ies'}` : ''].filter(Boolean).join(', ') : 'Reels and Stories on Kirk’s page';
+  const socNote = s.soc.length ? [nR ? `${nR} Reel${nR === 1 ? '' : 's'}` : '', nS ? `${nS} Stor${nS === 1 ? 'y' : 'ies'}` : ''].filter(Boolean).join(', ') : `Reels and Stories on ${esc(D.socialPage || 'Kirk’s page')}`;
   const c = (lbl, v, note, cv, pv, what, noneMsg) => `<div class="card"><p class="lbl">${lbl}</p><p class="big">${f(v)}</p><p class="note">${note}</p>${ps ? (noneMsg && !cv ? `<p class="chg">${noneMsg}</p>` : chg(cv, pv, what)) : ''}</div>`;
 
   const epRows = s.eps.map(e => {
@@ -73,7 +76,7 @@ function view(keys, opts) {
     ${c('Total views + downloads', s.total, 'Episodes and sponsored social posts', s.total, ps && ps.total, 'views')}
     ${c('Episode views + downloads', s.ep, `${s.eps.length} sponsored episode${s.eps.length === 1 ? '' : 's'}`, s.ep, ps && ps.ep, 'episode views')}
     ${c('Sponsored social views', s.sv, socNote, s.sv, ps && ps.sv, 'sponsored social posts', 'No sponsored posts this month')}
-    ${c(`Link clicks to ${esc(D.shortName)}`, s.clicks, `${f(s.sc)} from social, ${f(s.nc)} from newsletter`, s.clicks, ps && ps.clicks, 'link clicks')}
+    ${c(`Link clicks to ${esc(D.shortName)}`, s.clicks, HASNL ? `${f(s.sc)} from social, ${f(s.nc)} from newsletter` : 'From sponsored social posts', s.clicks, ps && ps.clicks, 'link clicks')}
   </div></section>
 
   ${single ? `<section class="keep noprint-trend"><div class="box"><h2>Views over time</h2><p class="sub">Every month of 2026 so far. Click a month to open it.</p>
@@ -92,14 +95,14 @@ function view(keys, opts) {
   <tfoot><tr class="tot"><td colspan="2">${s.eps.length} episode${s.eps.length === 1 ? '' : 's'}</td><td class="num">${f(s.yt)}</td><td class="num">${f(s.fb)}</td><td class="num">${f(s.au)}</td><td class="num">${f(s.ep)}</td><td class="num">${f(s.front)}</td><td class="num">${f(s.mid)}</td></tr></tfoot></table></div>
   <p class="note">— means the read did not run on that platform or in that slot (audio-only spots run in the podcast feed only).</p></section>
 
-  <section><h2>Sponsored social</h2><p class="sub">Each sponsored Reel and Story on Kirk’s personal page.</p>
+  <section><h2>Sponsored social</h2><p class="sub">Each sponsored Reel and Story on ${esc(SOCWHERE)}.</p>
   ${s.soc.length ? `<div class="tw"><table><thead><tr><th>Date</th><th>Post</th><th>Platform</th><th class="num">Views</th><th class="num">Interactions</th><th class="num">Link clicks</th></tr></thead><tbody>${socRows}</tbody>
   <tfoot><tr class="tot"><td colspan="3">${s.soc.length} post${s.soc.length === 1 ? '' : 's'}</td><td class="num">${f(s.sv)}</td><td class="num">${f(sum(s.soc, p => p.interactions))}</td><td class="num">${f(s.sc)}</td></tr></tfoot></table></div>
   <p class="note">— means the platform does not report that metric for the post (Instagram does not report link clicks on Reels).</p>` : '<p class="empty">No sponsored social posts this month.</p>'}</section>
 
-  <section><h2>Newsletter</h2><p class="sub">Kirk Cameron Newsletter sends with ${SN} placement.</p>
+  ${HASNL ? `<section><h2>Newsletter</h2><p class="sub">Kirk Cameron Newsletter sends with ${SN} placement.</p>
   ${s.nl.length ? `<div class="tw"><table><thead><tr><th>Date</th><th>Newsletter</th><th class="num">Delivered</th><th class="num">Unique opens</th><th class="num">Open rate</th><th class="num">${esc(D.shortName)} link clicks</th><th class="num">Unique ${esc(D.shortName)} clicks</th></tr></thead><tbody>${nlRows}</tbody>
-  ${s.nl.length > 1 ? `<tfoot><tr class="tot"><td colspan="2">${s.nl.length} sends</td><td class="num">${f(nd)}</td><td class="num">${f(no)}</td><td class="num">${(no / nd * 100).toFixed(1)}%</td><td class="num">${f(s.nc)}</td><td class="num">${f(sum(s.nl, n => n.uniqueClicks))}</td></tr></tfoot>` : ''}</table></div>` : '<p class="empty">No newsletter was sent this month.</p>'}</section>
+  ${s.nl.length > 1 ? `<tfoot><tr class="tot"><td colspan="2">${s.nl.length} sends</td><td class="num">${f(nd)}</td><td class="num">${f(no)}</td><td class="num">${(no / nd * 100).toFixed(1)}%</td><td class="num">${f(s.nc)}</td><td class="num">${f(sum(s.nl, n => n.uniqueClicks))}</td></tr></tfoot>` : ''}</table></div>` : '<p class="empty">No newsletter was sent this month.</p>'}</section>` : ''}
   </div>`;
 }
 

@@ -1,0 +1,125 @@
+{
+ "sponsor": "Best Christmas Ever",
+ "show": "The Kirk Cameron Show",
+ "preparedBy": "The Podcast Upload",
+ "dataThrough": "2026-11-30",
+ "reportDate": "2026-12-09",
+ "months": [
+  {
+   "key": "2026-09",
+   "episodes": [
+    {
+     "date": "2026-09-30",
+     "ep": "203",
+     "title": "I Found Something Better Than Ozempic. It's in Your…",
+     "read": "Front 1:08 · Mid 13:51",
+     "yt": 158102,
+     "fb": 240852,
+     "audio": 4974,
+     "total": 403928,
+     "front": 95791,
+     "mid": 52082
+    }
+   ],
+   "social": [
+    {
+     "date": "2026-09-30",
+     "kind": "Story",
+     "title": "@bcemovement",
+     "platform": "Instagram",
+     "views": 1743,
+     "interactions": 34,
+     "clicks": 8
+    }
+   ],
+   "newsletter": []
+  },
+  {
+   "key": "2026-10",
+   "episodes": [
+    {
+     "date": "2026-10-02",
+     "ep": "204",
+     "title": "My Wife Was Adopted. So Were Four of My Kids. Here's Our Story.",
+     "read": "Mid 11:59",
+     "yt": 65740,
+     "fb": 100567,
+     "audio": 4474,
+     "total": 170781,
+     "front": null,
+     "mid": 16953
+    },
+    {
+     "date": "2026-10-05",
+     "ep": "205",
+     "title": "God Doesn't Do Same-Day Delivery. He Gives Something Better.",
+     "read": "Mid 10:37",
+     "yt": 24038,
+     "fb": 74599,
+     "audio": 4726,
+     "total": 103363,
+     "front": null,
+     "mid": 12618
+    },
+    {
+     "date": "2026-10-12",
+     "ep": "208",
+     "title": "Protecting Your Heart Is Making You Lonelier. C.S. Lewis Saw It Coming.",
+     "read": "Front 0:30 · Mid 11:42",
+     "yt": 27342,
+     "fb": 46078,
+     "audio": 4619,
+     "total": 78039,
+     "front": 22393,
+     "mid": 13705
+    }
+   ],
+   "social": [
+    {
+     "date": "2026-10-13",
+     "kind": "Story",
+     "title": "@bcemovement",
+     "platform": "Facebook + Instagram (crossposted)",
+     "views": 2123,
+     "interactions": 31,
+     "clicks": 16
+    }
+   ],
+   "newsletter": []
+  },
+  {
+   "key": "2026-11",
+   "episodes": [
+    {
+     "date": "2026-11-06",
+     "ep": "219",
+     "title": "Democrats Swept the Midterms. Here’s the Real Problem.",
+     "read": "Front 0:31 · Mid 14:19",
+     "yt": 65274,
+     "fb": 839395,
+     "audio": 5311,
+     "total": 909980,
+     "front": 270704,
+     "mid": 44241
+    },
+    {
+     "date": "2026-11-09",
+     "ep": "220",
+     "title": "I Sat Through Peter Thiel’s Secret Antichrist Lectures. Here’s What Jesus Says…",
+     "read": "Front 0:42 · Mid 12:19",
+     "yt": 71967,
+     "fb": 305247,
+     "audio": 6063,
+     "total": 383277,
+     "front": 108414,
+     "mid": 38094
+    }
+   ],
+   "social": [],
+   "newsletter": []
+  }
+ ],
+ "shortName": "BCE",
+ "socialPage": "The Kirk Cameron Show page",
+ "newsletter": false
+}
