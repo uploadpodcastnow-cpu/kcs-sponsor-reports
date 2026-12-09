@@ -3,7 +3,7 @@
    PICTURE: headline stat cards + views-over-time line
    COLOUR and TYPE: white, ink #1C1C1A, olive #7D8261, slate badge #46555E, positive #2E7D4F; Poppins
    LAYOUT: one column: controls panel, summary line, cards, trend, platforms, tables */
-:root{color-scheme:light;--ink:#1C1C1A;--mut:#6B6B66;--line:#E7E4DC;--card:#F7F5F0;--acc:#7D8261;--badge:#46555E;--pos:#2E7D4F;--bg:#FBFAF7}
+:root{color-scheme:light;--ink:#1C1C1A;--mut:#6B6B66;--line:#E7E4DC;--card:#F5F3EE;--acc:#7D8261;--badge:#46555E;--pos:#2E7D4F;--bg:#F5F3EE}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{margin:0;background:#fff;color:var(--ink);font:15px/1.55 Poppins,"Segoe UI",Helvetica,Arial,sans-serif;overflow-x:clip}
