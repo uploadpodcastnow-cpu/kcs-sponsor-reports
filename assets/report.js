@@ -6,6 +6,9 @@ document.getElementById('title').textContent = `${D.sponsor} × ${D.show}`;
 const lg = document.getElementById('logo'); lg.alt = D.sponsor; lg.hidden = false;
 const M = D.months;
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// 'an' before a short name read with a vowel sound (ADF, AiG, NRA), 'a' otherwise (CHM, BCE)
+const AN = n => (/^[A-Z]{2,}$/.test(n) ? /^[AEFHILMNORSX]/.test(n) : /^[aeiou]/i.test(n)) ? 'an' : 'a';
+const SN = `${AN(D.shortName)} ${esc(D.shortName)}`;
 const f = v => (v === null || v === undefined) ? '—' : Math.round(v).toLocaleString('en-US');
 const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const MONL = ['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -83,7 +86,7 @@ function view(keys, opts) {
     <div class="pbox"><h3>Sponsored social</h3><p class="tot"><b>${f(s.sv)}</b> views</p>${s.sv ? bars(platS, s.sv) : '<p class="empty">No sponsored social posts this month.</p>'}</div>
   </div></section>
 
-  <section><h2>Sponsored episodes</h2><p class="sub">Every episode carrying a ${esc(D.shortName)} read${single ? ` in ${esc(name)}` : ''}, by platform, with estimated viewers at each read.</p>
+  <section><h2>Sponsored episodes</h2><p class="sub">Every episode carrying ${SN} read${single ? ` in ${esc(name)}` : ''}, by platform, with estimated viewers at each read.</p>
   <div class="tw"><table><thead><tr><th>Date</th><th>Episode</th><th class="num">YouTube</th><th class="num">Facebook</th><th class="num">Audio</th><th class="num">Total</th><th class="num">Est. viewers, early roll</th><th class="num">Est. viewers, mid-roll</th></tr></thead>
   <tbody>${epBody}</tbody>
   <tfoot><tr class="tot"><td colspan="2">${s.eps.length} episode${s.eps.length === 1 ? '' : 's'}</td><td class="num">${f(s.yt)}</td><td class="num">${f(s.fb)}</td><td class="num">${f(s.au)}</td><td class="num">${f(s.ep)}</td><td class="num">${f(s.front)}</td><td class="num">${f(s.mid)}</td></tr></tfoot></table></div>
@@ -94,7 +97,7 @@ function view(keys, opts) {
   <tfoot><tr class="tot"><td colspan="3">${s.soc.length} post${s.soc.length === 1 ? '' : 's'}</td><td class="num">${f(s.sv)}</td><td class="num">${f(sum(s.soc, p => p.interactions))}</td><td class="num">${f(s.sc)}</td></tr></tfoot></table></div>
   <p class="note">— means the platform does not report that metric for the post (Instagram does not report link clicks on Reels).</p>` : '<p class="empty">No sponsored social posts this month.</p>'}</section>
 
-  <section><h2>Newsletter</h2><p class="sub">Kirk Cameron Newsletter sends with a ${esc(D.shortName)} placement.</p>
+  <section><h2>Newsletter</h2><p class="sub">Kirk Cameron Newsletter sends with ${SN} placement.</p>
   ${s.nl.length ? `<div class="tw"><table><thead><tr><th>Date</th><th>Newsletter</th><th class="num">Delivered</th><th class="num">Unique opens</th><th class="num">Open rate</th><th class="num">${esc(D.shortName)} link clicks</th><th class="num">Unique ${esc(D.shortName)} clicks</th></tr></thead><tbody>${nlRows}</tbody>
   ${s.nl.length > 1 ? `<tfoot><tr class="tot"><td colspan="2">${s.nl.length} sends</td><td class="num">${f(nd)}</td><td class="num">${f(no)}</td><td class="num">${(no / nd * 100).toFixed(1)}%</td><td class="num">${f(s.nc)}</td><td class="num">${f(sum(s.nl, n => n.uniqueClicks))}</td></tr></tfoot>` : ''}</table></div>` : '<p class="empty">No newsletter was sent this month.</p>'}</section>
   </div>`;

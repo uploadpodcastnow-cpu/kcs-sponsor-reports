@@ -1,0 +1,152 @@
+{
+ "sponsor": "Alliance Defending Freedom",
+ "show": "The Kirk Cameron Show",
+ "preparedBy": "The Podcast Upload",
+ "dataThrough": "2026-11-30",
+ "reportDate": "2026-12-09",
+ "shortName": "ADF",
+ "months": [
+  {
+   "key": "2026-10",
+   "episodes": [
+    {
+     "date": "2026-10-07",
+     "ep": "206",
+     "title": "Why Is Everyone Waiting to Get Married? My Son Explains.",
+     "read": "Front 1:07 · Mid 16:52",
+     "yt": 71196,
+     "fb": 66849,
+     "audio": 4558,
+     "total": 142603,
+     "front": 39380,
+     "mid": 18513
+    },
+    {
+     "date": "2026-10-16",
+     "ep": "210",
+     "title": "Christa Pike Survived Lethal Injection. What Does the Bible Say?",
+     "read": "Front 0:17 · Mid 12:19",
+     "yt": 62237,
+     "fb": 265919,
+     "audio": 4413,
+     "total": 332569,
+     "front": 101666,
+     "mid": 33072
+    },
+    {
+     "date": "2026-10-19",
+     "ep": "211",
+     "title": "Wish God Would Just Text You the Answer? Do This Instead.",
+     "read": "Front 0:17 · Mid 13:02",
+     "yt": 17494,
+     "fb": 56042,
+     "audio": 4836,
+     "total": 78372,
+     "front": 18694,
+     "mid": 10806
+    },
+    {
+     "date": "2026-10-21",
+     "ep": "212",
+     "title": "God Is Not a Genie. Stop Treating Him Like One.",
+     "read": "Front 1:00 · Mid 16:17",
+     "yt": 24219,
+     "fb": 24481,
+     "audio": 4636,
+     "total": 53336,
+     "front": 15959,
+     "mid": 10368
+    },
+    {
+     "date": "2026-10-26",
+     "ep": "214",
+     "title": "Does the Bible Support the Death Penalty? What Scripture Says",
+     "read": "Front 0:31 · Mid 14:35",
+     "yt": 19093,
+     "fb": 33156,
+     "audio": 4351,
+     "total": 56600,
+     "front": 15903,
+     "mid": 9581
+    }
+   ],
+   "social": [],
+   "newsletter": [
+    {
+     "date": "2026-10-05",
+     "title": "Our second grandchild is here!",
+     "delivered": 157750,
+     "opens": 32002,
+     "openRate": 0.2029,
+     "clicks": 670,
+     "uniqueClicks": 596
+    }
+   ]
+  },
+  {
+   "key": "2026-11",
+   "episodes": [
+    {
+     "date": "2026-11-02",
+     "ep": "217",
+     "title": "What If God Never Answered Another Prayer? Before You Complain, Remember This.",
+     "read": "Front 0:07 · Mid 11:01",
+     "yt": 19049,
+     "fb": 33790,
+     "audio": 4618,
+     "total": 57457,
+     "front": 27427,
+     "mid": 9521
+    },
+    {
+     "date": "2026-11-13",
+     "ep": "221",
+     "title": "Does Trump Understand the Gospel?",
+     "read": "Front 3:31 · Mid 13:14",
+     "yt": 78916,
+     "fb": 488677,
+     "audio": 5387,
+     "total": 572980,
+     "front": 125053,
+     "mid": 33099
+    },
+    {
+     "date": "2026-11-16",
+     "ep": "222",
+     "title": "Dead as a Doornail. The Christmas Story Dickens Couldn’t Finish.",
+     "read": "Front 1:24 · Mid 10:53",
+     "yt": 66955,
+     "fb": 53191,
+     "audio": 5089,
+     "total": 125235,
+     "front": 41357,
+     "mid": 22634
+    },
+    {
+     "date": "2026-11-25",
+     "ep": "226",
+     "title": "Growing Up Without a Dad Doubles the Odds of Prison. Here’s Why",
+     "read": "Front 1:29 · Mid 10:47",
+     "yt": 15548,
+     "fb": 21540,
+     "audio": 4793,
+     "total": 41881,
+     "front": 9438,
+     "mid": 7620
+    }
+   ],
+   "social": [],
+   "newsletter": [
+    {
+     "date": "2026-11-02",
+     "title": "The Lost River Cave, Egypt, & more!",
+     "delivered": 157515,
+     "opens": 31514,
+     "openRate": 0.2001,
+     "clicks": 59,
+     "uniqueClicks": 40
+    }
+   ]
+  }
+ ]
+}
