@@ -1,0 +1,175 @@
+{
+ "sponsor": "Answers in Genesis",
+ "show": "The Kirk Cameron Show",
+ "preparedBy": "The Podcast Upload",
+ "dataThrough": "2026-11-30",
+ "reportDate": "2026-12-09",
+ "months": [
+  {
+   "key": "2026-03",
+   "episodes": [
+    {
+     "date": "2026-03-23",
+     "ep": "124",
+     "title": "What If Your Life Doesn’t Belong to You?",
+     "read": "Mid 12:31",
+     "yt": 13948,
+     "fb": 62139,
+     "audio": 6036,
+     "total": 82123,
+     "front": null,
+     "mid": 9188
+    }
+   ],
+   "social": [],
+   "newsletter": []
+  },
+  {
+   "key": "2026-04",
+   "episodes": [
+    {
+     "date": "2026-04-08",
+     "ep": "131",
+     "title": "Is It Better to Stay Single Than Get…",
+     "read": "Mid 22:36",
+     "yt": 12858,
+     "fb": 59329,
+     "audio": 5365,
+     "total": 77552,
+     "front": null,
+     "mid": 5758
+    },
+    {
+     "date": "2026-04-13",
+     "ep": "133",
+     "title": "How to Stop Letting Your Desires Control…",
+     "read": "Mid 8:41",
+     "yt": 13985,
+     "fb": 51106,
+     "audio": 5775,
+     "total": 70866,
+     "front": null,
+     "mid": 9570
+    }
+   ],
+   "social": [],
+   "newsletter": []
+  },
+  {
+   "key": "2026-05",
+   "episodes": [
+    {
+     "date": "2026-05-11",
+     "ep": "145",
+     "title": "I've Been to Neverland Ranch. Something Felt…",
+     "read": "Mid 11:54",
+     "yt": 412345,
+     "fb": 343480,
+     "audio": 5450,
+     "total": 761275,
+     "front": null,
+     "mid": 73187
+    }
+   ],
+   "social": [],
+   "newsletter": []
+  },
+  {
+   "key": "2026-06",
+   "episodes": [
+    {
+     "date": "2026-06-08",
+     "ep": "157",
+     "title": "The Bible That Terrified a King (And Built…",
+     "read": "Mid 17:26",
+     "yt": 13438,
+     "fb": 77440,
+     "audio": 5056,
+     "total": 95934,
+     "front": null,
+     "mid": 8280
+    }
+   ],
+   "social": [],
+   "newsletter": []
+  },
+  {
+   "key": "2026-08",
+   "episodes": [
+    {
+     "date": "2026-08-10",
+     "ep": "184",
+     "title": "Nolan Didn't Tell Homer's Story. Here's What…",
+     "read": "Front 0:16 · Mid 15:07",
+     "yt": 28553,
+     "fb": 250335,
+     "audio": 4886,
+     "total": 283774,
+     "front": 72971,
+     "mid": 14090
+    }
+   ],
+   "social": [],
+   "newsletter": []
+  },
+  {
+   "key": "2026-09",
+   "episodes": [
+    {
+     "date": "2026-09-09",
+     "ep": "197",
+     "title": "Millions Call Her an Apostle. My Son and I…",
+     "read": "Front 1:39 · Mid 16:52",
+     "yt": 153948,
+     "fb": 82702,
+     "audio": 5287,
+     "total": 241937,
+     "front": 86007,
+     "mid": 45213
+    }
+   ],
+   "social": [],
+   "newsletter": []
+  },
+  {
+   "key": "2026-10",
+   "episodes": [
+    {
+     "date": "2026-10-07",
+     "ep": "206",
+     "title": "Why Is Everyone Waiting to Get Married? My Son Explains.",
+     "read": "Mid 17:46",
+     "yt": 71196,
+     "fb": 66849,
+     "audio": 4558,
+     "total": 142603,
+     "front": null,
+     "mid": 17981
+    }
+   ],
+   "social": [],
+   "newsletter": []
+  },
+  {
+   "key": "2026-11",
+   "episodes": [
+    {
+     "date": "2026-11-04",
+     "ep": "218",
+     "title": "What Is Your Vice? Here’s How To Tell If It Controls You.",
+     "read": "Front 1:08 · Mid 22:23",
+     "yt": 39191,
+     "fb": 45763,
+     "audio": 4807,
+     "total": 89761,
+     "front": 22573,
+     "mid": 10650
+    }
+   ],
+   "social": [],
+   "newsletter": []
+  }
+ ],
+ "shortName": "AIG",
+ "newsletter": false
+}
