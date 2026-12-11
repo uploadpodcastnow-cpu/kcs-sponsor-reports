@@ -3,7 +3,7 @@
  "show": "The Kirk Cameron Show",
  "preparedBy": "The Podcast Upload",
  "dataThrough": "2026-11-30",
- "reportDate": "2026-12-08",
+ "reportDate": "2026-12-11",
  "months": [
   {
    "key": "2026-01",
@@ -81,6 +81,18 @@
      "mid": 8346
     },
     {
+     "date": "2026-01-21",
+     "ep": "99",
+     "title": "Can Christianity Survive Honest Questions?",
+     "read": "Audio-only spot (Mid 18:12)",
+     "yt": null,
+     "fb": null,
+     "audio": 6454,
+     "total": 6454,
+     "front": null,
+     "mid": null
+    },
+    {
      "date": "2026-01-23",
      "ep": "100",
      "title": "Trump and Greenland",
@@ -141,16 +153,52 @@
    "key": "2026-02",
    "episodes": [
     {
+     "date": "2026-02-02",
+     "ep": "104",
+     "title": "God Is Not Wasting Your Suffering, Even This",
+     "read": "Audio-only spot (Mid 3:36)",
+     "yt": null,
+     "fb": null,
+     "audio": 6523,
+     "total": 6523,
+     "front": null,
+     "mid": null
+    },
+    {
      "date": "2026-02-04",
-     "ep": "106",
+     "ep": "105",
      "title": "Hellgate’s Greatest Hits: Truth, Tension…",
      "read": "Mid 23:14",
      "yt": 22758,
      "fb": 53684,
-     "audio": 7914,
-     "total": 84356,
+     "audio": null,
+     "total": 76442,
      "front": null,
      "mid": 6868
+    },
+    {
+     "date": "2026-02-06",
+     "ep": "106",
+     "title": "Epstein, the Pope, and a Nation at a Breaking Point",
+     "read": "Audio-only spot (Mid 16:32)",
+     "yt": null,
+     "fb": null,
+     "audio": 7915,
+     "total": 7915,
+     "front": null,
+     "mid": null
+    },
+    {
+     "date": "2026-02-09",
+     "ep": "107",
+     "title": "Is There Ever a Time to Disobey the Government?",
+     "read": "Audio-only spot (Mid 14:12)",
+     "yt": null,
+     "fb": null,
+     "audio": 5489,
+     "total": 5489,
+     "front": null,
+     "mid": null
     },
     {
      "date": "2026-02-13",
@@ -165,6 +213,18 @@
      "mid": 10613
     },
     {
+     "date": "2026-02-16",
+     "ep": "109",
+     "title": "Greatness According to Jesus",
+     "read": "Audio-only spot (Mid 15:56)",
+     "yt": null,
+     "fb": null,
+     "audio": 6977,
+     "total": 6977,
+     "front": null,
+     "mid": null
+    },
+    {
      "date": "2026-02-20",
      "ep": "111",
      "title": "The 2026 Olympics",
@@ -175,6 +235,18 @@
      "total": 58872,
      "front": null,
      "mid": 3915
+    },
+    {
+     "date": "2026-02-23",
+     "ep": "112",
+     "title": "Overthinking Is Stealing Your Rest",
+     "read": "Audio-only spot (Mid 12:55)",
+     "yt": null,
+     "fb": null,
+     "audio": 7251,
+     "total": 7251,
+     "front": null,
+     "mid": null
     },
     {
      "date": "2026-02-27",
@@ -206,6 +278,18 @@
    "key": "2026-03",
    "episodes": [
     {
+     "date": "2026-03-02",
+     "ep": "115",
+     "title": "The Sun Obeys God. Do You?",
+     "read": "Audio-only spot (Mid 13:57)",
+     "yt": null,
+     "fb": null,
+     "audio": 6463,
+     "total": 6463,
+     "front": null,
+     "mid": null
+    },
+    {
      "date": "2026-03-06",
      "ep": "117",
      "title": "Are We Heading Toward Armageddon?",
@@ -216,6 +300,18 @@
      "total": 250156,
      "front": null,
      "mid": 21071
+    },
+    {
+     "date": "2026-03-09",
+     "ep": "118",
+     "title": "You Can Read Every Book and Still Miss the Truth",
+     "read": "Audio-only spot (Mid 8:19)",
+     "yt": null,
+     "fb": null,
+     "audio": 6006,
+     "total": 6006,
+     "front": null,
+     "mid": null
     },
     {
      "date": "2026-03-13",
@@ -240,6 +336,18 @@
      "total": 79597,
      "front": null,
      "mid": 8529
+    },
+    {
+     "date": "2026-03-20",
+     "ep": "123",
+     "title": "The Joseph Duggar Story",
+     "read": "Audio-only spot (Mid 25:16)",
+     "yt": null,
+     "fb": null,
+     "audio": 8174,
+     "total": 8174,
+     "front": null,
+     "mid": null
     },
     {
      "date": "2026-03-23",
@@ -338,6 +446,18 @@
      "mid": null
     },
     {
+     "date": "2026-04-10",
+     "ep": "132",
+     "title": "Trump’s Easter Bombshell",
+     "read": "Audio-only spot (Mid 18:22)",
+     "yt": null,
+     "fb": null,
+     "audio": 5820,
+     "total": 5820,
+     "front": null,
+     "mid": null
+    },
+    {
      "date": "2026-04-13",
      "ep": "133",
      "title": "How to Stop Letting Your Desires Control…",
@@ -360,6 +480,18 @@
      "total": 243183,
      "front": null,
      "mid": 17658
+    },
+    {
+     "date": "2026-04-20",
+     "ep": "136",
+     "title": "Your Spiritual Blind Spots Are Destroying Your Life",
+     "read": "Audio-only spot (Mid 12:19)",
+     "yt": null,
+     "fb": null,
+     "audio": 6390,
+     "total": 6390,
+     "front": null,
+     "mid": null
     },
     {
      "date": "2026-04-24",
@@ -451,6 +583,18 @@
      "mid": null
     },
     {
+     "date": "2026-05-15",
+     "ep": "147",
+     "title": "American Idol Just Crowned a Missouri Mom. She Almost Didn't Audition",
+     "read": "Audio-only spot (Mid 15:59)",
+     "yt": null,
+     "fb": null,
+     "audio": 5161,
+     "total": 5161,
+     "front": null,
+     "mid": null
+    },
+    {
      "date": "2026-05-18",
      "ep": "148",
      "title": "Project Hail Mary & The Greatest Story Ever…",
@@ -485,6 +629,18 @@
      "total": 74924,
      "front": null,
      "mid": 5430
+    },
+    {
+     "date": "2026-05-29",
+     "ep": "153",
+     "title": "American Food Is Broken. Regenerative Farmers Are Fixing It",
+     "read": "Audio-only spot (Mid 15:31)",
+     "yt": null,
+     "fb": null,
+     "audio": 5110,
+     "total": 5110,
+     "front": null,
+     "mid": null
     }
    ],
    "social": [
@@ -958,6 +1114,18 @@
      "fb": null,
      "audio": 5017,
      "total": 5017,
+     "front": null,
+     "mid": null
+    },
+    {
+     "date": "2026-09-12",
+     "ep": "198",
+     "title": "Your Kids Trust AI Completely. That Should Terrify You.",
+     "read": "Audio-only spot (Mid 15:25)",
+     "yt": null,
+     "fb": null,
+     "audio": 5641,
+     "total": 5641,
      "front": null,
      "mid": null
     },
