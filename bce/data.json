@@ -3,7 +3,7 @@
  "show": "The Kirk Cameron Show",
  "preparedBy": "The Podcast Upload",
  "dataThrough": "2026-11-30",
- "reportDate": "2026-12-09",
+ "reportDate": "2026-12-15",
  "months": [
   {
    "key": "2026-09",
@@ -115,7 +115,26 @@
      "mid": 38094
     }
    ],
-   "social": [],
+   "social": [
+    {
+     "date": "2026-12-09",
+     "kind": "Story",
+     "title": "@bcemovement (single mom's Christmas surprise)",
+     "platform": "Facebook + Instagram (crossposted)",
+     "views": 7921,
+     "interactions": 195,
+     "clicks": 8
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "Story",
+     "title": "@bcemovement (confetti surprise)",
+     "platform": "Facebook + Instagram (crossposted)",
+     "views": 5968,
+     "interactions": 309,
+     "clicks": 37
+    }
+   ],
    "newsletter": []
   }
  ],
