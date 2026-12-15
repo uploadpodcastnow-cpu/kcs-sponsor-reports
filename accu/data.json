@@ -3,7 +3,7 @@
  "show": "The Kirk Cameron Show",
  "preparedBy": "The Podcast Upload",
  "shortName": "ACCU",
- "socialPage": "Kirk’s Instagram and The Kirk Cameron Show pages",
+ "socialPage": "Kirk’s and The Kirk Cameron Show’s Facebook and Instagram pages",
  "newsletter": false,
  "months": [
   {
@@ -295,19 +295,19 @@
      "date": "2026-05-12",
      "kind": "Reel",
      "title": "Neverland Ranch",
-     "platform": "Instagram",
-     "views": 248631,
-     "interactions": 10705,
-     "clicks": null
+     "platform": "Facebook + Instagram (crossposted)",
+     "views": 805881,
+     "interactions": 21905,
+     "clicks": 156
     },
     {
      "date": "2026-05-20",
      "kind": "Reel",
      "title": "\"Somehow the idea of a healthy family…\"",
-     "platform": "Instagram",
-     "views": 506636,
-     "interactions": 48015,
-     "clicks": null
+     "platform": "Facebook + Instagram (crossposted)",
+     "views": 894117,
+     "interactions": 68537,
+     "clicks": 36
     }
    ],
    "newsletter": []
@@ -480,8 +480,8 @@
      "kind": "Reel",
      "title": "\"This isn't a grey area like some think…\"",
      "platform": "Facebook + Instagram (crossposted)",
-     "views": 79038,
-     "interactions": 4171,
+     "views": 79173,
+     "interactions": 4173,
      "clicks": 9
     }
    ],
@@ -532,5 +532,5 @@
   }
  ],
  "dataThrough": "2026-09-30",
- "reportDate": "2026-12-09"
+ "reportDate": "2026-12-15"
 }
