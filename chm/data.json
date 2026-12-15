@@ -3,7 +3,7 @@
  "show": "The Kirk Cameron Show",
  "preparedBy": "The Podcast Upload",
  "dataThrough": "2026-11-30",
- "reportDate": "2026-12-11",
+ "reportDate": "2026-12-15",
  "months": [
   {
    "key": "2026-01",
@@ -180,13 +180,13 @@
      "date": "2026-02-06",
      "ep": "106",
      "title": "Epstein, the Pope, and a Nation at a Breaking Point",
-     "read": "Audio-only spot (Mid 16:32)",
-     "yt": null,
-     "fb": null,
+     "read": "Mid 17:21",
+     "yt": 90545,
+     "fb": 146965,
      "audio": 7915,
-     "total": 7915,
+     "total": 245425,
      "front": null,
-     "mid": null
+     "mid": 21807
     },
     {
      "date": "2026-02-09",
@@ -449,13 +449,13 @@
      "date": "2026-04-10",
      "ep": "132",
      "title": "Trump’s Easter Bombshell",
-     "read": "Audio-only spot (Mid 18:22)",
-     "yt": null,
-     "fb": null,
+     "read": "Mid 18:19",
+     "yt": 61136,
+     "fb": 258119,
      "audio": 5820,
-     "total": 5820,
+     "total": 325075,
      "front": null,
-     "mid": null
+     "mid": 18348
     },
     {
      "date": "2026-04-13",
@@ -485,13 +485,13 @@
      "date": "2026-04-20",
      "ep": "136",
      "title": "Your Spiritual Blind Spots Are Destroying Your Life",
-     "read": "Audio-only spot (Mid 12:19)",
-     "yt": null,
-     "fb": null,
+     "read": "Mid 12:19",
+     "yt": 12838,
+     "fb": 39951,
      "audio": 6390,
-     "total": 6390,
+     "total": 59179,
      "front": null,
-     "mid": null
+     "mid": 8504
     },
     {
      "date": "2026-04-24",
@@ -586,13 +586,13 @@
      "date": "2026-05-15",
      "ep": "147",
      "title": "American Idol Just Crowned a Missouri Mom. She Almost Didn't Audition",
-     "read": "Audio-only spot (Mid 15:59)",
-     "yt": null,
-     "fb": null,
+     "read": "Mid 15:57",
+     "yt": 65160,
+     "fb": 955263,
      "audio": 5161,
-     "total": 5161,
+     "total": 1025584,
      "front": null,
-     "mid": null
+     "mid": 23489
     },
     {
      "date": "2026-05-18",
@@ -634,13 +634,13 @@
      "date": "2026-05-29",
      "ep": "153",
      "title": "American Food Is Broken. Regenerative Farmers Are Fixing It",
-     "read": "Audio-only spot (Mid 15:31)",
-     "yt": null,
-     "fb": null,
+     "read": "Mid 15:32",
+     "yt": 29375,
+     "fb": 74552,
      "audio": 5110,
-     "total": 5110,
+     "total": 109037,
      "front": null,
-     "mid": null
+     "mid": 10065
     }
    ],
    "social": [
@@ -1118,16 +1118,16 @@
      "mid": null
     },
     {
-     "date": "2026-09-12",
+     "date": "2026-09-11",
      "ep": "198",
      "title": "Your Kids Trust AI Completely. That Should Terrify You.",
-     "read": "Audio-only spot (Mid 15:25)",
-     "yt": null,
-     "fb": null,
+     "read": "Mid 15:24",
+     "yt": 37972,
+     "fb": 106238,
      "audio": 5641,
-     "total": 5641,
+     "total": 149851,
      "front": null,
-     "mid": null
+     "mid": 16295
     },
     {
      "date": "2026-09-21",
